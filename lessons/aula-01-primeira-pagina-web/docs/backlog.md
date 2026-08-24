@@ -4,19 +4,22 @@
 
 ## P1 — Entender a proposta
 
-**Como** visitante, **quero** compreender a proposta **para** saber qual problema o projeto pretende resolver.
+**Como** estudante, **quero** visualizar uma explicação sobre a organização dos estudos
+**para** entender como o projeto pode me ajudar.
 
-**Critério observável:** título e descrição aparecem sem erros na página.
+**Critério observável:** título e descrição aparecem corretamente na página.
 
-## P2 — Registrar interesse
+## P2 — Demonstrar interesse
 
-**Como** visitante, **quero** marcar interesse **para** indicar que a proposta é relevante para mim.
+**Como** estudante, **quero** clicar em um botão
+**para** demonstrar interesse pela proposta.
 
 **Critério observável:** o botão produz uma confirmação visível.
 
-## P3 — Receber retorno da ação
+## P3 — Receber confirmação
 
-**Como** visitante, **quero** visualizar uma mensagem **para** saber que meu clique foi reconhecido.
+**Como** estudante, **quero** receber uma mensagem após o clique
+**para** saber que minha ação foi reconhecida.
 
 **Critério observável:** o texto de status muda após o clique.
 
