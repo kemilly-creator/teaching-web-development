@@ -8,8 +8,8 @@ Trabalhe em dupla. O objetivo é reconhecer responsabilidades, criar componentes
 
 Marque a opção usada pela dupla:
 
-- [ ] **Rota A — npm:** desenvolvimento completo, com recompilação e HMR;
-- [ ] **Rota B — Python:** visualização do build pronto em `dist/`.
+- [X ] **Rota A — npm:** desenvolvimento completo, com recompilação e HMR;
+- [  N] **Rota B — Python:** visualização do build pronto em `dist/`.
 
 ### Rota A — npm
 
