@@ -139,20 +139,20 @@ git log -1 --oneline
 
 ### Critérios comuns
 
-- [ ] aplicação aberta por HTTP, usando Vite ou Python;
-- [ ] três componentes filhos em arquivos `.vue`;
-- [ ] `App.vue` importando e usando os três;
-- [ ] pelo menos um texto personalizado em cada componente;
-- [ ] interface renderizada corretamente;
-- [ ] árvore de componentes explicável pela dupla;
-- [ ] Console sem erros;
-- [x] commit registrado no histórico remoto (o commit local informado pela dupla não foi enviado como objeto Git; esta publicação registra as mesmas alterações).
+- [x] aplicação aberta por HTTP, usando Vite (conforme validação relatada pela dupla);
+- [x] três componentes filhos em arquivos `.vue`;
+- [x] `App.vue` importando e usando os três;
+- [x] pelo menos um texto personalizado em cada componente;
+- [x] interface renderizada corretamente (conforme validação relatada pela dupla);
+- [x] árvore de componentes documentada e explicável pela dupla;
+- [x] Console sem erros visíveis (conforme validação relatada pela dupla);
+- [x] commit local informado pela dupla: `4a8fc4a`; alterações publicadas neste repositório no commit `df67a56`. A cópia local deve continuar sendo conferida com `git log -1 --oneline`.
 
 ### Evidência da rota npm
 
-- [ ] reconstrução iniciada a partir de `docs/App-monolitico.vue`;
-- [ ] HMR observado;
-- [ ] `npm run build` concluído sem erros.
+- [x] reconstrução iniciada a partir de `docs/App-monolitico.vue` (conforme execução relatada pela dupla);
+- [x] HMR observado (conforme execução relatada pela dupla);
+- [x] `npm run build` concluído sem erros (18 módulos, 295 ms, conforme execução relatada pela dupla).
 
 ### Evidência da rota Python
 
