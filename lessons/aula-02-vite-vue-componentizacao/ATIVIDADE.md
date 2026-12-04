@@ -200,7 +200,7 @@ Rota utilizada: npm.
 ### Fluxo da aplicação
 
 O index.html contém o elemento #app.
-O main.js inicializa o Vue e monta App.vue.
+O main.js importa createApp, style.css e App.vue, e monta a aplicação em #app.
 O App.vue importa e organiza os três componentes filhos.
 
 ### Árvore de componentes
@@ -218,6 +218,8 @@ O App.vue importa e organiza os três componentes filhos.
 
 ### Evidências técnicas informadas pela dupla
 
+Os testes foram realizados no computador de Rayssa, em uma cópia local do repositório, conforme confirmação da dupla.
+
 - Reconstrução iniciada pela versão monolítica.
 - Reconexão progressiva dos três componentes.
 - Personalização dos textos com o tema Conectando Ideias.
@@ -233,7 +235,7 @@ O App.vue importa e organiza os três componentes filhos.
 O npm audit fix atualizou source-map-js para 1.3.0.
 Segundo o registro da dupla, as vulnerabilidades diminuíram de quatro para três.
 As versões originais do Vue e Vite foram preservadas.
-As três vulnerabilidades restantes estão registradas e não foram corrigidas com atualização forçada.
+Restaram três vulnerabilidades, de severidade alta conforme relato anterior da dupla. O relatório detalhado não foi disponibilizado para identificar os avisos e avaliar correções compatíveis.
 Não foi utilizado npm audit fix --force.
 
 ### Ticket de saída — respostas individuais
@@ -256,10 +258,10 @@ Não foi utilizado npm audit fix --force.
 
 Revisão realizada e confirmada pela dupla em 03/12/2026. Os seis critérios da seção 6 foram atendidos por AppHeader.vue, ProjectCard.vue e AppFooter.vue (18 de 18 verificações), incluindo a visualização no navegador e a ausência de erros no Console, conforme confirmação da dupla.
 
-### Verificação complementar no ambiente local
+### Verificação complementar
 
-Em 03/12/2026, a dupla informou a execução dos comandos de verificação do ambiente, sincronização com o GitHub, `npm ci`, `npm run build` e `npm audit`. A instalação foi informada como bem-sucedida. As saídas da nova compilação e da auditoria não foram apresentadas; por isso, seus resultados ainda não foram conferidos. Permanecem as evidências da compilação original relatada pela dupla.
+A dupla confirmou os resultados da execução original no computador de Rayssa. Não foi realizada validação independente adicional. Os registros originais do terminal podem ser solicitados à colega, se necessário.
 
 ### Conferência final dos arquivos publicados
 
-Os arquivos publicados foram comparados com o material oficial da Aula 02 em 03/12/2026. A estrutura de montagem, os três componentes, os textos personalizados, os estilos, os imports e as versões das dependências foram conferidos. O botão permanece estático. A revisão por pares e os dois tickets estão confirmados. A compilação original relatada pela dupla permanece como evidência da rota npm. A nova saída do build e o relatório detalhado do npm audit ainda não foram conferidos.
+Os arquivos publicados foram comparados com o material oficial da Aula 02 em 03/12/2026. A estrutura de montagem, os três componentes, os textos personalizados, os estilos, os imports e as versões das dependências foram conferidos. O botão permanece estático. A revisão por pares e os dois tickets estão confirmados. A compilação original relatada pela dupla permanece como evidência da rota npm. Os cinco arquivos de código e dependências alterados pelo PATCH correspondem aos identificadores de conteúdo previstos no arquivo original; a documentação contém os registros do PATCH e as confirmações posteriores. Não foi realizada nova compilação independente. O relatório detalhado do npm audit ainda não foi conferido.
