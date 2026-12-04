@@ -156,6 +156,8 @@ git log -1 --oneline
 
 ### Evidência da rota Python
 
+Não aplicável: escolhemos a rota npm.
+
 - [ ] build de referência servido a partir de `dist/`;
 - [ ] diferença entre código-fonte e build explicada;
 - [ ] alteração no fonte validada posteriormente por uma máquina com npm ou apresentada ao professor para validação.
@@ -257,3 +259,7 @@ Revisão realizada e confirmada pela dupla em 03/12/2026. Os seis critérios da 
 ### Verificação complementar no ambiente local
 
 Em 03/12/2026, a dupla informou a execução dos comandos de verificação do ambiente, sincronização com o GitHub, `npm ci`, `npm run build` e `npm audit`. A instalação foi informada como bem-sucedida. As saídas da nova compilação e da auditoria não foram apresentadas; por isso, seus resultados ainda não foram conferidos. Permanecem as evidências da compilação original relatada pela dupla.
+
+### Conferência final dos arquivos publicados
+
+Os arquivos publicados foram comparados com o material oficial da Aula 02 em 03/12/2026. A estrutura de montagem, os três componentes, os textos personalizados, os estilos, os imports e as versões das dependências foram conferidos. O botão permanece estático. A revisão por pares e os dois tickets estão confirmados. A compilação original relatada pela dupla permanece como evidência da rota npm. A nova saída do build e o relatório detalhado do npm audit ainda não foram conferidos.
