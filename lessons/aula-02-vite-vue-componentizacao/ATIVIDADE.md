@@ -254,3 +254,6 @@ Não foi utilizado npm audit fix --force.
 
 Revisão realizada e confirmada pela dupla em 03/12/2026. Os seis critérios da seção 6 foram atendidos por AppHeader.vue, ProjectCard.vue e AppFooter.vue (18 de 18 verificações), incluindo a visualização no navegador e a ausência de erros no Console, conforme confirmação da dupla.
 
+### Verificação complementar no ambiente local
+
+Em 03/12/2026, a dupla informou a execução dos comandos de verificação do ambiente, sincronização com o GitHub, `npm ci`, `npm run build` e `npm audit`. A instalação foi informada como bem-sucedida. As saídas da nova compilação e da auditoria não foram apresentadas; por isso, seus resultados ainda não foram conferidos. Permanecem as evidências da compilação original relatada pela dupla.
