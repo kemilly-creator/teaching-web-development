@@ -243,7 +243,12 @@ Não foi utilizado npm audit fix --force.
 3. O App.vue importa e utiliza três componentes separados, cada um com sua própria responsabilidade.
 4. Utilizamos a rota npm, que permite a atualização automática da aplicação, mas depende do Node.js e das dependências instaladas.
 
-**Rayssa Gabriela Morais — rayssa-gm:** aguardando confirmação individual.
+**Rayssa Gabriela Morais — rayssa-gm (sugestões de respostas, aguardando validação individual)**
+
+1. Vue é o framework utilizado para construir a interface, e Vite é a ferramenta que auxilia no desenvolvimento da aplicação.
+2. Porque o AppHeader.vue possui uma função específica e pode ser utilizado e editado separadamente.
+3. A divisão do código em três componentes independentes, importados e utilizados no App.vue, comprova a componentização.
+4. Escolhemos a rota npm, que permite visualizar as alterações automaticamente, mas necessita do Node.js e das dependências instaladas.
 
 ### Revisão por pares
 
