@@ -1,8 +1,8 @@
 <template>
   <article class="project-card">
-    <p class="label">Desafio inicial</p>
-    <h2>Problema observado</h2>
-    <p>Como tornar as informações do projeto mais claras para a comunidade?</p>
+    <p class="label">Proposta da equipe</p>
+    <h2>Projetos dos estudantes</h2>
+    <p>Como divulgar as ideias desenvolvidas no IFMA?</p>
     <button type="button">Marcar interesse</button>
   </article>
 </template>

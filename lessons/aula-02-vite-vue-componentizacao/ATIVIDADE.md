@@ -8,8 +8,8 @@ Trabalhe em dupla. O objetivo é reconhecer responsabilidades, criar componentes
 
 Marque a opção usada pela dupla:
 
-- [X ] **Rota A — npm:** desenvolvimento completo, com recompilação e HMR;
-- [  N] **Rota B — Python:** visualização do build pronto em `dist/`.
+- [x] **Rota A — npm:** desenvolvimento completo, com recompilação e HMR;
+- [ ] **Rota B — Python:** visualização do build pronto em `dist/`.
 
 ### Rota A — npm
 
@@ -146,7 +146,7 @@ git log -1 --oneline
 - [ ] interface renderizada corretamente;
 - [ ] árvore de componentes explicável pela dupla;
 - [ ] Console sem erros;
-- [ ] commit local visível no histórico.
+- [x] commit registrado no histórico remoto (o commit local informado pela dupla não foi enviado como objeto Git; esta publicação registra as mesmas alterações).
 
 ### Evidência da rota npm
 
@@ -178,3 +178,72 @@ O botão ainda é estático. Na Aula 3 investigaremos:
 - como guardar e atualizar valores da interface.
 
 Até lá, **não** é necessário adicionar `props`, `emit`, `ref`, `reactive` ou `@click` a este projeto.
+
+
+## Registro da dupla
+
+- Rayssa Gabriela Morais — https://github.com/rayssa-gm
+- Kêmilly Beatriz Castro dos Santos — https://github.com/kemilly-creator
+
+### Projeto: Conectando Ideias
+
+Rota utilizada: npm.
+
+### Comparação antes e depois
+
+1. Foram separadas as responsabilidades do cabeçalho, cartão e rodapé.
+2. AppHeader.vue, ProjectCard.vue e AppFooter.vue podem ser compreendidos isoladamente.
+3. Componentes pequenos demais podem dificultar a leitura e aumentar a complexidade sem necessidade.
+
+### Fluxo da aplicação
+
+O index.html contém o elemento #app.
+O main.js inicializa o Vue e monta App.vue.
+O App.vue importa e organiza os três componentes filhos.
+
+### Árvore de componentes
+
+- App.vue
+  - AppHeader.vue: cabeçalho e apresentação.
+  - ProjectCard.vue: conteúdo principal do projeto.
+  - AppFooter.vue: identificação e rodapé.
+
+### Anatomia dos componentes
+
+- template: estrutura da interface.
+- script setup: imports e lógica quando necessários.
+- style scoped: estilos limitados ao componente.
+
+### Evidências técnicas informadas pela dupla
+
+- Reconstrução iniciada pela versão monolítica.
+- Reconexão progressiva dos três componentes.
+- Personalização dos textos com o tema Conectando Ideias.
+- Aplicação validada em http://localhost:5176/.
+- HMR confirmado conforme relato de Rayssa.
+- Console sem erros visíveis conforme relato de Rayssa; a evidência visual não foi anexada a esta revisão.
+- Build final informado: 18 módulos, concluído em 295 ms.
+- Ambiente informado: Node.js 26.7.0, npm 11.19.0 e Vite 8.2.1.
+- Rota Python: não aplicável à execução escolhida.
+
+### Segurança das dependências
+
+O npm audit fix atualizou source-map-js para 1.3.0.
+Segundo o registro da dupla, as vulnerabilidades diminuíram de quatro para três.
+As versões originais do Vue e Vite foram preservadas.
+As três vulnerabilidades restantes estão registradas e não foram corrigidas com atualização forçada.
+Não foi utilizado npm audit fix --force.
+
+### Ticket de saída — respostas sugeridas para validação individual
+
+As respostas abaixo são um apoio para estudo e precisam ser confirmadas e escritas individualmente por cada integrante.
+
+1. Vue é o framework e Vite organiza o ambiente de desenvolvimento.
+2. AppHeader.vue concentra a responsabilidade pelo cabeçalho e pode ser mantido e reutilizado separadamente.
+3. A evidência é a árvore App.vue com imports e uso de AppHeader, ProjectCard e AppFooter, cada um em seu próprio arquivo.
+4. A dupla utilizou npm; essa rota oferece recompilação e HMR, mas depende do Node.js e das dependências instaladas.
+
+### Revisão por pares
+
+A revisão por pares ainda precisa ser confirmada pelas integrantes. Para cada um dos três componentes, verifiquem os seis critérios da seção 6 antes de marcar os itens como concluídos.
+
