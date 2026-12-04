@@ -234,14 +234,16 @@ As versões originais do Vue e Vite foram preservadas.
 As três vulnerabilidades restantes estão registradas e não foram corrigidas com atualização forçada.
 Não foi utilizado npm audit fix --force.
 
-### Ticket de saída — respostas sugeridas para validação individual
+### Ticket de saída — respostas individuais
 
-As respostas abaixo são um apoio para estudo e precisam ser confirmadas e escritas individualmente por cada integrante.
+**Kêmilly Beatriz Castro dos Santos — kemilly-creator (confirmado em 03/12/2026)**
 
-1. Vue é o framework e Vite organiza o ambiente de desenvolvimento.
-2. AppHeader.vue concentra a responsabilidade pelo cabeçalho e pode ser mantido e reutilizado separadamente.
-3. A evidência é a árvore App.vue com imports e uso de AppHeader, ProjectCard e AppFooter, cada um em seu próprio arquivo.
-4. A dupla utilizou npm; essa rota oferece recompilação e HMR, mas depende do Node.js e das dependências instaladas.
+1. O Vue é o framework, enquanto o Vite organiza o ambiente de desenvolvimento.
+2. Porque possui uma responsabilidade própria, sendo responsável pelo cabeçalho da aplicação.
+3. O App.vue importa e utiliza três componentes separados, cada um com sua própria responsabilidade.
+4. Utilizamos a rota npm, que permite a atualização automática da aplicação, mas depende do Node.js e das dependências instaladas.
+
+**Rayssa Gabriela Morais — rayssa-gm:** aguardando confirmação individual.
 
 ### Revisão por pares
 
