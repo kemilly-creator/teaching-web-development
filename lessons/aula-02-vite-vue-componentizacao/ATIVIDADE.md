@@ -117,12 +117,12 @@ Nem todo componente precisa conter as três regiões. Nesta versão, apenas `App
 
 Para cada componente, verifique:
 
-- [ ] nome coerente com a responsabilidade;
-- [ ] arquivo na pasta `src/components/`;
-- [ ] import correto em `App.vue`;
-- [ ] tag usada no template;
-- [ ] conteúdo visível no navegador;
-- [ ] ausência de erros no Console.
+- [x] nome coerente com a responsabilidade;
+- [x] arquivo na pasta `src/components/`;
+- [x] import correto em `App.vue`;
+- [x] tag usada no template;
+- [x] conteúdo visível no navegador;
+- [x] ausência de erros no Console.
 
 ## 7. Registrar o incremento
 
@@ -245,5 +245,5 @@ As respostas abaixo são um apoio para estudo e precisam ser confirmadas e escri
 
 ### Revisão por pares
 
-A revisão por pares ainda precisa ser confirmada pelas integrantes. Para cada um dos três componentes, verifiquem os seis critérios da seção 6 antes de marcar os itens como concluídos.
+Revisão realizada e confirmada pela dupla em 03/12/2026. Os seis critérios da seção 6 foram atendidos por AppHeader.vue, ProjectCard.vue e AppFooter.vue (18 de 18 verificações), incluindo a visualização no navegador e a ausência de erros no Console, conforme confirmação da dupla.
 
